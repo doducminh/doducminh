@@ -9,10 +9,13 @@
 <p align="center"><b>Konyappi! 👾</b></p>
 
 <p align="center">
-🚀 <b>Trưởng nhóm kỹ thuật &amp; Lập trình viên Full-Stack</b>, chuyên làm các nền tảng <b>Chính phủ điện tử</b> và <b>trường đại học</b> cỡ lớn.<br/>
-Tôi dẫn dắt thiết kế cổng một cửa <b>Onegate</b>, các <b>cổng dịch vụ cho sinh viên &amp; nhà trường</b>,<br/>
-và hệ thống <b>SSO / định danh</b> tập trung — đã chạy thật ở cơ quan nhà nước<br/>
-và nhiều trường đại học khắp Việt Nam.
+🚀 <b>Senior Full-Stack Engineer &amp; Tech Lead</b> — Next.js · .NET · Rust · Định danh &amp; phân quyền.<br/>
+Hơn 5 năm làm các nền tảng <b>Chính phủ điện tử</b> và <b>đại học</b> chạy thật khắp Việt Nam (<b>Onegate</b>, <b>SSO Keycloak</b>, tích hợp <b>VNeID</b> / <b>VNPost</b>),<br/>
+giờ đang tự xây và vận hành nền tảng <b>định danh, phân quyền &amp; quản lý secret</b> tại <a href="https://theboys.vn">theboys.vn</a>.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%C4%90ang_t%C3%ACm_vi%E1%BB%87c-Senior_Full--Stack_·_Tech_Lead_·_Platform-0A7D33?style=for-the-badge" alt="Đang tìm việc">
 </p>
 
 <p align="center"><sub><i>"I'm actually really smart. People just don't expect it."</i></sub></p>
@@ -25,102 +28,91 @@ và nhiều trường đại học khắp Việt Nam.
 
 **Frontend**
 
-![Next.js](https://img.shields.io/badge/Next.js_14→16-000000?style=flat&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React_18→19-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React_19.2-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript_5.9-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
 ![tRPC](https://img.shields.io/badge/tRPC_11-2596BE?style=flat&logo=trpc&logoColor=white)
-![React Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat&logo=react-query&logoColor=white)
+![React Query](https://img.shields.io/badge/TanStack_Query_5-FF4154?style=flat&logo=react-query&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest_4-6E9F18?style=flat&logo=vitest&logoColor=white)
 
-- **Next.js 16 (App Router) · React 19 · TypeScript** — dùng luôn React Compiler
-- shadcn/ui + Radix UI + **Tailwind CSS v4 (OKLCH)**, Framer Motion
-- **tRPC 11** + TanStack Query 5 + SuperJSON — type-safe từ đầu tới cuối
-- React Hook Form 7 + **Zod 4**, NextAuth 5 (Credentials · Google · **Keycloak PKCE**)
-- **next-intl 4** (đa ngôn ngữ), Zustand 5 + nuqs, AG Grid 35, ECharts / Recharts
-- Real-time bằng **SignalR**, cache Redis, logging với Winston
+- **Next.js 16 (App Router, Server Actions) · React 19.2**, dùng React Compiler
+- shadcn/ui + Radix / Base UI + **Tailwind CSS v4**, Motion, AG Grid
+- **tRPC 11 / oRPC** + TanStack Query 5 — type-safe đầu-cuối, contract dùng chung với backend
+- React Hook Form + **Zod 4**, **next-intl 4**, Zustand 5 + nuqs
+- Đăng nhập OIDC + PKCE bằng `openid-client` + `iron-session` (BFF), kiểm tra a11y (WCAG A/AA)
 
 **Backend**
 
-![.NET](https://img.shields.io/badge/.NET_9-512BD4?style=flat&logo=dotnet&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
-![Keycloak](https://img.shields.io/badge/Keycloak-008AAA?style=flat&logo=keycloak&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust_2024-000000?style=flat&logo=rust&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=flat&logo=dotnet&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS_12-E0234E?style=flat&logo=nestjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma_7-2D3748?style=flat&logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_18-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=flat&logo=elasticsearch&logoColor=white)
 
-- **Microservices .NET 9** dựng theo Clean Architecture (Application · Domain · Infrastructure · Web)
-- **CQRS** với Mediator (source-generated), Minimal API, API versioning, NSwag/OpenAPI
-- **EF Core** chạy trên SQL Server · PostgreSQL (pgvector) · MongoDB, thêm Dapper & bulk operations
-- **Keycloak** lo xác thực/phân quyền (AuthServices SDK · UMA), Duende token management, OIDC, JWT, Argon2
-- Hàng đợi & job nền: **RabbitMQ · Kafka (KafkaFlow) · MassTransit · Hangfire**, Avro serialization
-- **SignalR** (Redis backplane + MessagePack), Elasticsearch + Serilog, Polly cho resilience
-- Mapster / Mapperly, FluentValidation, xuất tài liệu (OpenXML · PDF · QR/barcode), MailKit
+- **Rust** — axum 0.8 · tokio · sqlx · utoipa (OpenAPI), lỗi chuẩn RFC 9457, OpenTelemetry, image dựng offline tái lập được
+- **.NET 10** — Clean Architecture, CQRS (Mediator source-generated), Minimal API, EF Core 10, SignalR, Hangfire, Polly
+- **NestJS 12** + Prisma 7, contract oRPC, test e2e trong Docker
+- Hàng đợi & tìm kiếm: **RabbitMQ · Kafka · Debezium CDC**, Elasticsearch · Meilisearch, Valkey
 
-**Lĩnh vực**
+**Định danh & hạ tầng**
 
-- 🏛️ **Onegate** — cổng dịch vụ hành chính một cửa & dịch vụ công trực tuyến (DVCTT)
-- 🎓 **Hệ thống thông tin đại học (UIS)** — cổng dịch vụ cho sinh viên & nhà trường, chạy ở nhiều trường
-- 🪪 **eCitizen** — mạng xã hội cho công dân / doanh nghiệp trên địa bàn
-- 🔐 **SSO / quản lý định danh & truy cập** tập trung (Keycloak, UMA)
+![Keycloak](https://img.shields.io/badge/Keycloak-008AAA?style=flat&logo=keycloak&logoColor=white)
+![OpenFGA](https://img.shields.io/badge/OpenFGA-3B4CCA?style=flat&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
+![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=flat&logo=turborepo&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+- **Keycloak** / FerrisKey (OIDC, PKCE), **OpenFGA** ReBAC + AuthZEN, Psono / OpenBao quản lý secret
+- Docker Compose + Nginx/TLS trên Linux, SeaweedFS (S3), CrowdSec, VictoriaMetrics / VictoriaLogs, Gatus
+- Monorepo pnpm + Turborepo, GitHub Actions với runner tự host, sao lưu có bản offsite
 
 > *"Why do we say there are plenty of fish in the sea, when their population declines every year?"*
 
 ---
 
-### 🏫 Đang chạy thực tế
+### 🔭 Đang xây — [theboys.vn](https://theboys.vn)
 
-Các sản phẩm tôi dẫn dắt / xây dựng, hiện đang vận hành tại các trường đại học ở Việt Nam:
+- **Viết lại IAM API từ .NET 10 sang Rust** — OpenFGA là nơi ra quyết định phân quyền duy nhất, contract OpenAPI khoá bằng test nên web app không phải đổi
+- **rust-kit** — crate Rust dùng chung (HTTP, xác thực JWT/JWKS, OpenFGA, telemetry, lỗi RFC 9457, S3, Centrifugo), v0.1 → v0.10
+- **secret-api** — dịch vụ Rust cấp token riêng cho từng app và trả secret từ Psono
+- **Monorepo TypeScript** — web IAM Next.js 16 + service NestJS dùng chung contract oRPC, ~1.700 test tự động
+- **Hạ tầng tự host** — ~36 container: Keycloak, OpenFGA, RabbitMQ, PostgreSQL, SeaweedFS, Psono, giám sát
+- **Làm việc cùng AI** — bộ setup Claude Code tự viết: luật dự án, vault tài liệu, sổ quyền git, điều phối nhiều phiên
+- Công khai: [engineering-standards](https://github.com/theboysvn/engineering-standards) — quy chuẩn PR theo fork, issue/PR, log và lỗi
 
-**Onegate** (cổng một cửa) — đang dùng tại:
-`HCMUE` · `HVNH` · `Thang Long` · `HCMULAW` · `UEL`
+### 🏫 Đã chạy thật (2021 – 2026)
 
-**SSO / Định danh** (nền Keycloak) — đang dùng tại:
-`QNU` · `UEL` · `HVNH` · `DLU`
+**Onegate** (cổng dịch vụ công một cửa) — `HCMUE` · `HVNH` · `Thăng Long` · `HCMULAW` · `UEL`
 
----
+**SSO / Định danh** (Keycloak) — `QNU` · `UEL` · `HVNH` · `DLU`
 
-### 🔭 Hiện tại
-
-- Xây dựng **SSO client nền Keycloak** hiện đại trên Next.js 16 + React 19
-- Dẫn dắt kiến trúc frontend cho **Onegate** và các cổng dịch vụ đại học
+**Tích hợp quốc gia** — đăng nhập định danh **VNeID** (tỉnh Khánh Hòa) · trả kết quả dịch vụ công qua **VNPost**
 
 > *"Yappi!"* 👾
 
-### 💡 Thứ tôi quan tâm
+### 💡 Điều tôi coi trọng
 
-Kiến trúc gọn gàng, code type-safe từ đầu tới cuối, viết sao để tái sử dụng được,
-và ship phần mềm chạy ổn định cho người dùng khối nhà nước & giáo dục.
+Kiến trúc sạch, contract type-safe từ đầu tới cuối, khối dựng tái sử dụng được,
+đo trước rồi mới sửa — và phần mềm vẫn chạy ổn sau khi đã giao.
 
 > *"My memoir is going to be called* ***Deeper***.*"*
 
 ---
 
-### 📊 Những con số
+### 📊 Năm 2026 qua con số
 
-> **3.795 commit** trên 12 repo · 2021 → 2026 · xây dựng nền tảng chính phủ &amp; đại học
-
-**Ngôn ngữ**
-
-![C#](https://img.shields.io/badge/C%23-55.5%25-512BD4?style=flat-square&logo=c-sharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-22.5%25-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-11.3%25-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![CSS](https://img.shields.io/badge/CSS-9.3%25-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-```text
-C#          ███████████████████████████░░░░░░░░░░░░░░░░░░░░░  55.5%
-TypeScript  ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  22.5%
-JavaScript  █████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  11.3%
-CSS         ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   9.3%
-```
+> **~12.000 contribution trên GitHub** từ tháng 6 tới tháng 12/2026 · 12+ repository · TypeScript · Rust · C#
 
 <p align="center"><sub><i>"We're all just trying to find something deeper."</i></sub></p>
 
 <p align="center">
-  🌐 <a href="https://theboys.vn">theboys.vn</a> &nbsp;·&nbsp; 📫 <a href="mailto:doducminh1511@gmail.com">doducminh1511@gmail.com</a>
+  🌐 <a href="https://theboys.vn">theboys.vn</a> &nbsp;·&nbsp; 💼 <a href="https://www.linkedin.com/in/doducminh/">LinkedIn</a> &nbsp;·&nbsp; 📫 <a href="mailto:doducminh1511@gmail.com">doducminh1511@gmail.com</a>
 </p>
 
 <p align="center"><b>Otsuyappi! 👾</b></p>
